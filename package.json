@@ -1,0 +1,51 @@
+{
+  "name": "meu-chat-4",
+  "version": "1.0.0",
+  "description": "meu-chat (4)",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7851,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.meuchat4.pc",
+    "productName": "meu-chat (4)",
+    "executableName": "meu-chat-4",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "meu-chat (4)",
+      "artifactName": "meu-chat-4-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "meu-chat-4-sem-instalar.exe"
+    }
+  }
+}
